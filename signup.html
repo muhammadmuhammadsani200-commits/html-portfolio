@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Join the club</title>
+   <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <h1>Join the coding club</h1>
+  <form>
+    <p>
+    <label for="name">Enter your name</label>
+    <input id="name" name="name" type="text" autocomplete="name" required>
+      </p>
+    <p>
+    <label for="email">Email</label>
+    <input id="email" type="email" name="email" autocomplete="email" required>
+      </p>
+    <p>
+      <label for="phone">Phone (in your country code)</label>
+      <input id="phone" name="phone" type="tel" autocomplete="tel">
+    </p>
+    <p>
+      <label for="level">select your level</label>
+      <select id="level" name="level">
+        <option value="">Select level</option>
+        <option value="Beginner">Beginner</option>
+        <option value="middle">Middle</option>
+        <option value="expert"> expert</option>
+      </select>
+      <fieldset>
+        <legend>Which class did you take?</legend>
+        <p>
+          <input id="soup" name="class" type="radio" value="soup">
+          <label for="soup">Soups</label>
+          <label for="bread">Bread</label>
+          <label for="salad">Salads</label>
+        </p>
+        <p>
+          <input id="bread" name="class" type="radio" value="bread">
+          <label for="bread">Bread</label>
+        </p>
+        <p>
+          <input id="salad" name="class" type="radio" value="salad">
+          <label for="salad">Salads</label>
+        </p>
+      </fieldset>
+    
+      <p>
+      <label for="message">Anything we should know?</label><br>
+      <textarea id="message" name="message" rows="4" cols="30" maxlength="500"></textarea>
+    </p>
+      <p>
+        <input id="agree" name="agree" type="checkbox" value="yes">
+        <label for="agree">I agree to the terms and conditions</label>
+      </p>
+      <p>
+      <button type="submit">Sign up</button>
+        </p>
+  </form>
+</body>
+</html>
